@@ -1,0 +1,8 @@
+- [x] Change body background to white (#ffffff)
+- [x] Update navbar background to blue (#007bff) and adjust text colors
+- [x] Update hero section background and text colors for light theme
+- [x] Update h3 background and color for light theme
+- [x] Standardize all buttons to simple blue style (#007bff background, white text)
+- [x] Update genres section background and colors
+- [x] Update contact section background and colors
+- [x] Update footer background and colors
